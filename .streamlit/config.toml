@@ -1,0 +1,13 @@
+[server]
+maxUploadSize = 500
+maxMessageSize = 500
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#3A7D44"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F8F3"
+textColor = "#243126"
+font = "sans serif"
